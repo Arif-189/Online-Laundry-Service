@@ -1,0 +1,233 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f0f0f0;
+    color: #333;
+}
+
+
+.container {
+    width: 90%;
+    margin: 0 auto;
+}
+
+
+header {
+    background-color: #1E9A6B;
+    padding: 20px 0;
+    color: white;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+}
+
+nav ul {
+    list-style: none;
+    padding-top: 10px;
+}
+
+nav ul li {
+    display: inline;
+    margin-right: 30px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 1.1em;
+    transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: #FFD700;
+}
+
+
+#hero {
+    background-color: #1E9A6B;
+    color: white;
+    padding: 60px 0;
+    text-align: center;
+    background-image: url('https://via.placeholder.com/1920x600'); 
+    background-size: cover;
+    background-position: center;
+}
+
+#hero h2 {
+    font-size: 2.5em;
+    margin-bottom: 15px;
+}
+
+#hero p {
+    font-size: 1.2em;
+    margin-bottom: 20px;
+}
+
+.cta-btn {
+    background-color: #FFD700;
+    color: #333;
+    padding: 15px 30px;
+    font-size: 1.1em;
+    text-decoration: none;
+    border-radius: 30px;
+    transition: background-color 0.3s ease;
+}
+
+.cta-btn:hover {
+    background-color: #FFB600;
+}
+
+
+section {
+    padding: 60px 0;
+}
+
+h2 {
+    font-size: 2.5em;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.service, .pricing-card {
+    margin-bottom: 30px;
+}
+
+.service h3, .pricing-card h3 {
+    font-size: 2em;
+    margin-bottom: 10px;
+}
+
+.service p, .pricing-card p {
+    font-size: 1.1em;
+}
+#servicess{
+    height: 250px;
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-evenly;
+
+}
+#servicess ul{
+    margin-top: 20px;
+}
+#servicess ul li{
+    list-style-type: none;
+}
+#servicess ul li a{
+    text-decoration: none;
+}
+.serv{
+    height: 170px;
+    width: 120px;
+    background-color: darkolivegreen;
+}
+#one{
+    height: 100px;
+    width: 100px;
+    margin: 10px;
+    background-color: white;
+    background-image: url("service1.png");
+    background-size: cover;
+}
+.serv a{
+    text-decoration: none;
+    color: black;
+}
+#two{
+    height: 100px;
+    width: 100px;
+    margin: 10px;
+    background-color: white;
+    background-image: url("service2.png");
+    background-size: cover;
+}
+#three{
+    height: 100px;
+    width: 100px;
+    margin: 10px;
+    background-color: white;
+    background-image: url("service3.png");
+    background-size: cover;
+}
+#four{
+    height: 100px;
+    width: 100px;
+    margin: 10px;
+    background-color: white;
+    background-image: url("service4.png");
+    background-size: cover;
+
+.pricing-table {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 40px;
+}
+
+.pricing-card {
+    background-color: white;
+    padding: 40px;
+    text-align: center;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 30%;
+    transition: transform 0.3s ease;
+}
+
+.pricing-card:hover {
+    transform: translateY(-10px);
+}
+
+.pricing-card .price {
+    font-size: 2em;
+    color: #1E9A6B;
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+
+form {
+    max-width: 600px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+}
+
+form input, form textarea {
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 1em;
+}
+
+form button {
+    background-color: #1E9A6B;
+    color: white;
+    padding: 15px;
+    border: none;
+    font-size: 1.1em;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+form button:hover {
+    background-color: #FFD700;
+}
+
+
+footer {
+    background-color: #333;
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+}

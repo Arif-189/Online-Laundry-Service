@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laundry System</title>
+    <link rel="stylesheet" href="trackorder.css">
+</head>
+<body>
+    <nav class="navbar">
+        <h1>Laundry System</h1>
+        <div>
+            <a href="index.html">Home</a>
+            <a href="#track">Track Order</a>
+            <a href="shops.html">Shops</a>
+        </div>
+    </nav>
+    
+    <section id="home" class="container">
+        <h2>Welcome to Our Laundry Service</h2>
+        <p>Get your clothes cleaned with ease.</p>
+        <button onclick="schedulePickup()">Schedule a Pickup</button>
+    </section>
+    
+    <section id="track" class="container">
+        <h2>Track Your Order</h2>
+        <input type="text" id="orderId" placeholder="Enter Order ID">
+        <button onclick="checkStatus()">Check Status</button>
+    </section>
+    
+    <script src="trackorder.js"></script>
+</body>
+</html>

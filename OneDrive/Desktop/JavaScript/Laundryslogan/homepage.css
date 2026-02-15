@@ -1,0 +1,110 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+main{
+    height: 100vh;
+    width: 100vw;
+    
+}
+#header{
+    height: 100px;
+    background-color: rgb(196, 248, 106);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2em;
+    color: coral;
+}
+#navbar{
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: coral;
+    
+}
+#navbar a{
+    text-decoration: none;
+    margin-left: 50px;
+}
+#body{
+    width: 100%;
+}
+#best{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 15px;
+}
+h3{
+    text-align: center;
+    margin-top: 15px;
+}
+#services{
+    height: 250px;
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-evenly;
+
+}
+#services ul{
+    margin-top: 20px;
+}
+#services ul li{
+    list-style-type: none;
+}
+#services ul li a{
+    text-decoration: none;
+}
+.service{
+    height: 170px;
+    width: 120px;
+    background-color: darkolivegreen;
+}
+#one{
+    height: 100px;
+    width: 100px;
+    margin: 10px;
+    background-color: white;
+    background-image: url("service1.png");
+    background-size: cover;
+}
+.service a{
+    text-decoration: none;
+    color: black;
+}
+#two{
+    height: 100px;
+    width: 100px;
+    margin: 10px;
+    background-color: white;
+    background-image: url("service2.png");
+    background-size: cover;
+}
+#three{
+    height: 100px;
+    width: 100px;
+    margin: 10px;
+    background-color: white;
+    background-image: url("service3.png");
+    background-size: cover;
+}
+#four{
+    height: 100px;
+    width: 100px;
+    margin: 10px;
+    background-color: white;
+    background-image: url("service4.png");
+    background-size: cover;
+}
+#body-last{
+    height: 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+}
+#contact-us{
+    font-size: 25px;
+}

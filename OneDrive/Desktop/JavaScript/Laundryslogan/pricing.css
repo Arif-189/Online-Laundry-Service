@@ -1,0 +1,57 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f2f4f8;
+    color: #333;
+    padding: 20px;
+  }
+  
+  .pricing-section {
+    max-width: 900px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  }
+  
+  .pricing-section h1 {
+    text-align: center;
+    color: #007bff;
+    margin-bottom: 10px;
+  }
+  
+  .pricing-section p {
+    text-align: center;
+    color: #555;
+    margin-bottom: 30px;
+  }
+  
+  .pricing-table {
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    gap: 10px;
+  }
+  
+  .table-header {
+    display: contents;
+    font-weight: bold;
+    background-color: #e9ecef;
+    padding: 10px 0;
+    border-bottom: 2px solid #ccc;
+  }
+  
+  .table-row {
+    display: contents;
+    border-bottom: 1px solid #ddd;
+  }
+  
+  .table-row div,
+  .table-header div {
+    padding: 12px 8px;
+  }
+  
+  .table-row:nth-child(even) {
+    background-color: #f9f9f9;
+  }
+  
